@@ -1,1 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>eCuisine Tombrown Cereal — New Upgrade</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<style>
+:root {
+  --primary: #e67e22;
+  --secondary: #27ae60;
+  --dark: #333;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #fffaf4;
+  color: var(--dark);
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+  100% { transform: scale(1); }
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* ===== FLOATING WHATSAPP ===== */
+.whatsapp-float {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: #25d366;
+  color: #fff;
+  padding: 14px 22px;
+  border-radius: 50px;
+  font-weight: bold;
+  text-decoration: none;
+  z-index: 999;
+  animation: pulse 1.8s infinite;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* ===== HERO ===== */
+.hero {
+  background: linear-gradient(135deg, #f39c12, #e67e22);
+  color: white;
+  padding: 70px 20px 50px;
+  border-radius: 0 0 30px 30px;
+  text-align: center;
+  animation: fadeUp 1s ease;
+}
+
+.badge {
+  background: #fff;
+  color: var(--primary);
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.hero img {
+  max-width: 260px;
+  margin: 25px auto;
+  display: block;
+  animation: float 3s ease-in-out infinite;
+}
+
+.hero h1 {
+  font-size: 2.6em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1em;
+}
+
+.hero a {
+  display: inline-block;
+  background: #25d366;
+  color: white;
+  padding: 15px 32px;
+  border-radius: 30px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-top: 20px;
+  animation: pulse 2s infinite;
+}
+
+/* ===== COUNTDOWN ===== */
+.countdown {
+  background: #fff3e0;
+  color: #c0392b;
+  padding: 18px;
+  border-radius: 12px;
+  margin: 30px 0;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* ===== SECTIONS ===== */
+.section { margin: 60px 0; }
+
+.section h2 {
+  text-align: center;
+  color: var(--primary);
+  margin-bottom: 30px;
+}
+
+/* ===== FEATURES ===== */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.card strong { color: var(--secondary); }
+
+/* ===== PRODUCT SHOWCASE ===== */
+.product-showcase {
+  text-align: center;
+}
+
+.product-showcase img {
+  max-width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+}
+
+/* ===== CTA ===== */
+.cta {
+  background: var(--secondary);
+  color: white;
+  padding: 50px 20px;
+  border-radius: 25px;
+  text-align: center;
+}
+
+.cta a {
+  background: white;
+  color: var(--secondary);
+  padding: 16px 35px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.footer {
+  text-align: center;
+  font-size: 0.85em;
+  color: #777;
+  margin: 40px 0 10px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- FLOATING WHATSAPP -->
+<a id="waFloat" class="whatsapp-float" href="#">
+  💬 Order on WhatsApp
+</a>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="badge">NEW UPGRADE</div>
+  <h1>eCuisine Tombrown Cereal</h1>
+  <p>Nutritious. Filling. Trusted by families.</p>
+
+  <!-- PRODUCT IMAGE -->
+<img src="tombrown.png" alt="Tom Brown Cereal">
+  <a id="waHero" href="#">Order Now on WhatsApp</a>
+</div>
+
+<div class="container">
+
+  <!-- COUNTDOWN -->
+  <div class="countdown" id="countdown">
+    🚚 FREE DELIVERY ends in 14d 00h 00m 00s
+  </div>
+
+  <div class="section">
+    <h2>What’s New in This Upgrade</h2>
+    <div class="features">
+      <div class="card"><strong>More Nutrition</strong><p>Better energy and fullness.</p></div>
+      <div class="card"><strong>Same Taste</strong><p>No flavour compromise.</p></div>
+      <div class="card"><strong>Better Ingredients</strong><p>Carefully selected natural foods.</p></div>
+      <div class="card"><strong>Family Focused</strong><p>Perfect for all ages.</p></div>
+    </div>
+  </div>
+
+  <div class="section product-showcase">
+    <h2>Tom Brown Today</h2>
+    <img src="tombrown1.png" alt="Tom Brown Packaging">
+  </div>
+
+  <div class="cta">
+    <h2>Order Today & Enjoy Free Delivery</h2>
+    <a id="waCTA" href="#">Chat on WhatsApp</a>
+  </div>
+
+  <div class="footer">
+    © eCuisine Foods — nourishing families, better every time.
+  </div>
+
+</div>
+
+<script>
+/* ===== 14-DAY COUNTDOWN (STARTS TODAY) ===== */
+const DAYS = 14;
+const KEY = "freeDelivery14Days";
+const countdown = document.getElementById("countdown");
+
+let endTime = localStorage.getItem(KEY);
+
+if (!endTime) {
+  endTime = Date.now() + DAYS * 24 * 60 * 60 * 1000;
+  localStorage.setItem(KEY, endTime);
+} else {
+  endTime = Number(endTime);
+}
+
+setInterval(() => {
+  const remaining = endTime - Date.now();
+
+  if (remaining <= 0) {
+    countdown.textContent = "🚚 Free delivery offer has ended.";
+    return;
+  }
+
+  const d = Math.floor(remaining / 86400000);
+  const h = Math.floor((remaining % 86400000) / 3600000);
+  const m = Math.floor((remaining % 3600000) / 60000);
+  const s = Math.floor((remaining % 60000) / 1000);
+
+  countdown.textContent =
+    `🚚 FREE DELIVERY ends in ${d}d ${h}h ${m}m ${s}s`;
+}, 1000);
+
+/* ===== WHATSAPP REDIRECT ===== */
+const phone = "2348080942328";
+const message = encodeURIComponent(
+  "Hello! I want to order the upgraded eCuisine Tombrown Cereal with free delivery."
+);
+
+const waLink = `https://wa.me/${phone}?text=${message}`;
+
+document.getElementById("waFloat").href = waLink;
+document.getElementById("waHero").href = waLink;
+document.getElementById("waCTA").href = waLink;
+</script>
+
+</body>
+</html>
